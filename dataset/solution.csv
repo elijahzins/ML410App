@@ -1,0 +1,37 @@
+id,label,Usage
+3,Washing Dishes|Complete,Public
+4,Washing Dishes|Complete,Private
+5,Washing Dishes|Incomplete,Public
+6,Taking Out Trash|Incomplete,Public
+11,Taking Out Trash|Incomplete,Private
+14,Washing Dishes|Incomplete,Private
+21,Taking Out Trash|Complete,Private
+23,Washing Dishes|Complete,Public
+24,Washing Dishes|Incomplete,Public
+27,Washing Dishes|Incomplete,Public
+29,Taking Out Trash|Complete,Private
+30,Washing Dishes|Incomplete,Private
+32,Taking Out Trash|Complete,Public
+33,Washing Dishes|Incomplete,Private
+36,Washing Dishes|Incomplete,Public
+37,Washing Dishes|Complete,Public
+39,Washing Dishes|Incomplete,Public
+45,Washing Dishes|Complete,Public
+51,Washing Dishes|Complete,Private
+55,Taking Out Trash|Incomplete,Private
+57,Washing Dishes|Incomplete,Private
+59,Taking Out Trash|Incomplete,Public
+62,Taking Out Trash|Complete,Public
+70,Taking Out Trash|Complete,Private
+71,Washing Dishes|Complete,Private
+73,Taking Out Trash|Incomplete,Public
+75,Taking Out Trash|Complete,Private
+76,Washing Dishes|Complete,Private
+78,Taking Out Trash|Incomplete,Public
+83,Washing Dishes|Complete,Private
+85,Taking Out Trash|Incomplete,Private
+86,Taking Out Trash|Incomplete,Public
+93,Taking Out Trash|Complete,Public
+94,Taking Out Trash|Incomplete,Public
+95,Taking Out Trash|Incomplete,Private
+97,Taking Out Trash|Incomplete,Private

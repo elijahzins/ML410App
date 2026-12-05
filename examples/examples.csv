@@ -1,0 +1,6 @@
+file,kind,id,true_label,predicted,confidence
+correct_83.jpg,correct,83,Washing Dishes|Complete,Washing Dishes|Complete,0.927
+correct_94.jpg,correct,94,Taking Out Trash|Incomplete,Taking Out Trash|Incomplete,0.885
+correct_51.jpg,correct,51,Washing Dishes|Complete,Washing Dishes|Complete,0.88
+mistake_33.jpg,mistake,33,Washing Dishes|Incomplete,Washing Dishes|Complete,0.577
+mistake_11.jpg,mistake,11,Taking Out Trash|Incomplete,Taking Out Trash|Complete,0.485

@@ -1,0 +1,67 @@
+id,image_file,image_url,label
+1,image_001.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_001.jpg,Washing Dishes|Complete
+2,image_002.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_002.jpg,Washing Dishes|Incomplete
+7,image_007.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_007.jpg,Washing Dishes|Complete
+8,image_008.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_008.jpg,Washing Dishes|Incomplete
+9,image_009.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_009.jpg,Taking Out Trash|Complete
+10,image_010.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_010.jpg,Taking Out Trash|Complete
+12,image_012.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_012.jpg,Washing Dishes|Complete
+13,image_013.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_013.jpg,Taking Out Trash|Complete
+15,image_015.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_015.jpg,Washing Dishes|Incomplete
+16,image_016.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_016.jpg,Taking Out Trash|Complete
+17,image_017.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_017.jpg,Washing Dishes|Incomplete
+18,image_018.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_018.jpg,Taking Out Trash|Incomplete
+19,image_019.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_019.jpg,Taking Out Trash|Incomplete
+20,image_020.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_020.jpg,Washing Dishes|Incomplete
+22,image_022.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_022.jpg,Washing Dishes|Complete
+25,image_025.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_025.jpg,Washing Dishes|Incomplete
+26,image_026.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_026.jpg,Taking Out Trash|Complete
+28,image_028.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_028.jpg,Washing Dishes|Incomplete
+31,image_031.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_031.jpg,Washing Dishes|Incomplete
+34,image_034.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_034.jpg,Taking Out Trash|Incomplete
+35,image_035.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_035.jpg,Taking Out Trash|Incomplete
+38,image_038.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_038.jpg,Washing Dishes|Complete
+40,image_040.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_040.jpg,Washing Dishes|Complete
+41,image_041.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_041.jpg,Taking Out Trash|Complete
+42,image_042.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_042.jpg,Taking Out Trash|Incomplete
+43,image_043.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_043.jpg,Washing Dishes|Incomplete
+44,image_044.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_044.jpg,Washing Dishes|Complete
+46,image_046.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_046.jpg,Washing Dishes|Incomplete
+47,image_047.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_047.jpg,Washing Dishes|Incomplete
+48,image_048.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_048.jpg,Washing Dishes|Incomplete
+49,image_049.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_049.jpg,Washing Dishes|Complete
+50,image_050.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_050.jpg,Washing Dishes|Complete
+52,image_052.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_052.jpg,Washing Dishes|Complete
+53,image_053.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_053.jpg,Taking Out Trash|Incomplete
+54,image_054.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_054.jpg,Taking Out Trash|Incomplete
+56,image_056.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_056.jpg,Taking Out Trash|Incomplete
+58,image_058.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_058.jpg,Washing Dishes|Incomplete
+60,image_060.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_060.jpg,Washing Dishes|Incomplete
+61,image_061.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_061.jpg,Taking Out Trash|Complete
+63,image_063.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_063.jpg,Taking Out Trash|Complete
+64,image_064.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_064.jpg,Washing Dishes|Complete
+65,image_065.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_065.jpg,Taking Out Trash|Incomplete
+66,image_066.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_066.jpg,Washing Dishes|Incomplete
+67,image_067.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_067.jpg,Washing Dishes|Complete
+68,image_068.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_068.jpg,Washing Dishes|Complete
+69,image_069.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_069.jpg,Taking Out Trash|Incomplete
+72,image_072.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_072.jpg,Taking Out Trash|Incomplete
+74,image_074.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_074.jpg,Taking Out Trash|Complete
+77,image_077.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_077.jpg,Taking Out Trash|Complete
+79,image_079.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_079.jpg,Taking Out Trash|Incomplete
+80,image_080.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_080.jpg,Taking Out Trash|Incomplete
+81,image_081.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_081.jpg,Washing Dishes|Complete
+82,image_082.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_082.jpg,Taking Out Trash|Complete
+84,image_084.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_084.jpg,Taking Out Trash|Incomplete
+87,image_087.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_087.jpg,Taking Out Trash|Complete
+88,image_088.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_088.jpg,Washing Dishes|Incomplete
+89,image_089.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_089.jpg,Taking Out Trash|Complete
+90,image_090.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_090.jpg,Taking Out Trash|Incomplete
+91,image_091.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_091.jpg,Taking Out Trash|Incomplete
+92,image_092.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_092.jpg,Taking Out Trash|Incomplete
+96,image_096.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_096.jpg,Washing Dishes|Complete
+98,image_098.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_098.jpg,Taking Out Trash|Incomplete
+99,image_099.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_099.jpg,Washing Dishes|Complete
+100,image_100.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_100.jpg,Taking Out Trash|Incomplete
+101,image_101.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_101.jpg,Washing Dishes|Complete
+102,image_102.jpg,https://raw.githubusercontent.com/elijahzins/chore-images/main/image_102.jpg,Taking Out Trash|Incomplete
