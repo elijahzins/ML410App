@@ -3,7 +3,8 @@
 Upload a photo of someone washing dishes or taking out the trash. The app predicts the chore
 as either washing dishes or taking out the trash and whether the task is complete or incomplete, based on an image. 
 
-The live app is hosted using Google Cloud. It can be accessed at this link: https://chore-classifier-4044699918.us-central1.run.app
+The live app is hosted using Google Cloud. It can be accessed at this link: https://chore-classifier-4044699918.us-central1.run.app 
+This will go inactive when not accessed, this requires a boot up which may take a few minutes.
 
 To use the app, you can: upload, drag, or select one of the example images. The model will run and make a prediction on one of the four classes. These represent the combinations given the chore type and completion status. 
 
